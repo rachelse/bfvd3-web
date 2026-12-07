@@ -38,10 +38,7 @@ export default {
     data: () => ({
         mini: true,
         links: [
-            // { title: "Dark enzymes prediction", href: "https://github.com/jurgjn/af-protein-universe" },
-            // { title: "Data download", href: "https://afdb-cluster.steineggerlab.workers.dev" },
-            // { title: "Beltrao Lab", href: "https://imsb.ethz.ch/research/beltrao.html" },
-            { title: "Data download", href: "https://bfvd.steineggerlab.workers.dev/" },
+            { title: "Data download", href: "https://bfvd.mmseqs.org/" },
             { title: "Steinegger Lab", href: "https://steineggerlab.com/en/" },
         ]
     }),
